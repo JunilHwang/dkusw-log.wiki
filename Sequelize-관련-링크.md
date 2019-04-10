@@ -13,3 +13,6 @@ https://github.com/RobinBuschmann/sequelize-typescript/tree/master/example/model
 ### 5. Model Loader
 https://michalzalecki.com/using-sequelize-with-typescript/
 
+### 6. Velog DB
+https://github.com/velopert/velog/tree/master/velog-backend/src/database
+
