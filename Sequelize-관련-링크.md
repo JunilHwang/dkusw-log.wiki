@@ -16,3 +16,5 @@ https://michalzalecki.com/using-sequelize-with-typescript/
 ### 6. Velog DB
 https://github.com/velopert/velog/tree/master/velog-backend/src/database
 
+### 7. NestJS + Sequelize + Typescript
+https://docs.nestjs.com/recipes/sql-sequelize
