@@ -1,6 +1,6 @@
 ### React Router
-- https://velopert.com/3417
-- https://reacttraining.com/react-router/web/guides/quick-start
+- 공식문서 : https://reacttraining.com/react-router/web/guides/quick-start
+- 튜토리얼 : https://velopert.com/3417
 - Match type : https://stackoverflow.com/questions/47135217/what-to-declare-react-router-argument-as-in-typescript/47142141
 
 ### React icons
