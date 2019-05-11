@@ -27,3 +27,6 @@ const Vegetable = ({ FruitStore }) => (
 
 export default inject('FruitStore')(observer(Vegetable))
 ```
+
+### proxy 설정
+https://github.com/facebook/create-react-app/issues/5587
