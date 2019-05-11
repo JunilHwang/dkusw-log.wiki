@@ -16,5 +16,14 @@
 ### Mobx
 
 - Redux vs Mobx : http://woowabros.github.io/experience/2019/01/02/kimcj-react-mobx.html
+- mobx functional
+```jsx
+import React from 'react'
+import { inject, observer } from 'mobx-react'
 
+const Vegetable = ({ FruitStore }) => (
+  <h1>{FruitStore.favorite}</h1>
+)
 
+export default inject('FruitStore')(observer(Vegetable))
+```
