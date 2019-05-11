@@ -16,7 +16,7 @@
 ### Mobx
 
 - Redux vs Mobx : http://woowabros.github.io/experience/2019/01/02/kimcj-react-mobx.html
-- mobx functional
+- mobx functional : https://github.com/mobxjs/mobx/issues/853
 ```jsx
 import React from 'react'
 import { inject, observer } from 'mobx-react'
